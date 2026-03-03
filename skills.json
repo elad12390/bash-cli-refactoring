@@ -1,0 +1,17 @@
+{
+  "name": "@elad12390/bash-cli-refactoring",
+  "version": "1.0.0",
+  "description": "Refactor bash CLI tools systematically. Helper extraction, god function decomposition, bash gotchas (set -e, local masking, ANSI-C quoting), BDD testing with pytest-bdd, command patterns, and a 9-item anti-pattern catalog. Triggers: refactor bash, bash CLI, shell script refactoring, bash best practices, bash anti-patterns, bash god function, BDD bash, test bash CLI, bash set -e, bash debugging, shell script patterns, bash code quality, bash cleanup, refactoring CLI tool",
+  "permissions": {
+    "network": {
+      "outbound": []
+    },
+    "filesystem": {
+      "read": [
+        "**/*"
+      ],
+      "write": []
+    },
+    "subprocess": false
+  }
+}
